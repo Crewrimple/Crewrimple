@@ -1,10 +1,12 @@
-
 <p align="center">
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1746A2,100:00BFFF&height=200&section=header&text=Crewrimple&fontSize=65&fontColor=ffffff&animation=fadeIn&fontAlignY=38"/>
 </p>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&pause=1000&color=00BFFF&center=true&vCenter=true&width=650&lines=Backend+Developer;PHP+%7C+Laravel+%7C+Golang;Welcome+to+my+GitHub!"/>
+</p>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=clipse66&color=00BFFF&style=for-the-badge&label=PROFILE+VIEWS"/>
 </p>
 
 
