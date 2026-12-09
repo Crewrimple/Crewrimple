@@ -51,9 +51,8 @@
 
 
 
-### 📊 Языки программирования:
+### 🔥 GitHub Streak:
 
 <p align="center">
-  <img width="650" src="https://quickchart.io/chart?w=650&h=300&bkg=%230d1117&c={type:'doughnut',data:{labels:['PHP','JavaScript','Go','C%23','HTML','CSS'],datasets:[{data:[40,25,15,10,5,5],backgroundColor:['%23777bb4','%23f1e05a','%2300ADD8','%23178600','%23e34c26','%23563d7c'],borderColor:'%230d1117'}]},options:{legend:{position:'left',labels:{fontColor:'%23c9d1d9',fontSize:14}},title:{display:true,text:'My%20Programming%20Languages',fontColor:'%2358a6ff',fontSize:22},cutoutPercentage:65,plugins:{datalabels:{display:false}}}}"/>
+  <img width="100%" src="https://streak-stats.demolab.com?user=Crewrimple&theme=transparent&hide_border=false&border=30363D&ring=00BFFF&fire=00BFFF&currStreakLabel=58A6FF&sideLabels=58A6FF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E"/>
 </p>
-
