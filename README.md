@@ -37,16 +37,18 @@
 
 ---
 
+
 ### ⚙️ GitHub статистика:
 
 <p align="center">
   <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Crewrimple&theme=github_dark"/>
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Crewrimple&theme=github_dark"/>
+  <img width="49%" src="https://quickchart.io/chart?w=500&amp;h=290&amp;bkg=%230d1117&amp;c=%7Btype%3A%27doughnut%27%2Cdata%3A%7Blabels%3A%5B%27PHP%27%2C%27JavaScript%27%2C%27Go%27%2C%27C%23%27%2C%27HTML%27%2C%27CSS%27%5D%2Cdatasets%3A%5B%7Bdata%3A%5B40%2C25%2C15%2C10%2C5%2C5%5D%2CbackgroundColor%3A%5B%27%23777bb4%27%2C%27%23f1e05a%27%2C%27%2300ADD8%27%2C%27%23178600%27%2C%27%23e34c26%27%2C%27%23563d7c%27%5D%2CborderColor%3A%27%230d1117%27%7D%5D%7D%2Coptions%3A%7Blegend%3A%7Bposition%3A%27left%27%2Clabels%3A%7BfontColor%3A%27%23c9d1d9%27%7D%7D%2Ctitle%3A%7Bdisplay%3Atrue%2Ctext%3A%27My%20Programming%20Languages%27%2CfontColor%3A%27%2358a6ff%27%2CfontSize%3A20%7D%2CcutoutPercentage%3A65%2Cplugins%3A%7Bdatalabels%3A%7Bdisplay%3Afalse%7D%7D%7D%7D"/>
 </p>
 
 <p align="center">
   <img width="99%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Crewrimple&theme=github_dark"/>
 </p>
+
 
 
 ### 📊 Языки программирования:
