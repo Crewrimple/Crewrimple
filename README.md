@@ -8,7 +8,7 @@
 
 ### 👨‍💻 Обо мне:
 
-Я Backend-разработчик <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30px">.
+Я Backend-разработчик <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30px">
 
 Мой путь в IT начался ещё со школы. Я пробовал себя в разных направлениях, но больше всего меня заинтересовала Backend-разработка. Продолжаю изучать новые технологии и создавать собственные проекты.
 
