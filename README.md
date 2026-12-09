@@ -6,12 +6,6 @@
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&pause=1000&color=00BFFF&center=true&vCenter=true&width=650&lines=Backend+Developer;PHP+%7C+Laravel+%7C+Golang;Welcome+to+my+GitHub!"/>
 </p>
-
-<p align="center">
-  <img src="https://img.shields.io/github/followers/Crewrimple?style=for-the-badge&logo=github&color=blue"/>
-  <img src="https://img.shields.io/github/stars/Crewrimple?style=for-the-badge&logo=github&color=yellow"/>
-</p>
-
 ---
 
 ### 👨‍💻 Обо мне:
