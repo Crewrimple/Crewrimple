@@ -1,9 +1,24 @@
 
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1746A2,100:00BFFF&height=200&section=header&text=Crewrimple&fontSize=65&fontColor=ffffff&animation=fadeIn&fontAlignY=38"/>
+</p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&pause=1000&color=00BFFF&center=true&vCenter=true&width=650&lines=Backend+Developer;PHP+%7C+Laravel+%7C+Golang;Welcome+to+my+GitHub!"/>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/github/followers/Crewrimple?style=for-the-badge&logo=github&color=blue"/>
+  <img src="https://img.shields.io/github/stars/Crewrimple?style=for-the-badge&logo=github&color=yellow"/>
+</p>
+
+---
+
 ### 👨‍💻 Обо мне:
 
 Я Backend-разработчик <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30px">.
 
-Мой путь в IT начался ещё со школы. Я пробовал себя в разных направлениях, но больше всего меня заинтересовала Backend-разработка. Продолжаю изучать новые языки и технологии.
+Мой путь в IT начался ещё со школы. Я пробовал себя в разных направлениях, но больше всего меня заинтересовала Backend-разработка. Продолжаю изучать новые технологии и создавать собственные проекты.
 
 <p align="center">
   <img width="600" src="github-snake.svg" alt="Snake"/>
@@ -43,4 +58,8 @@
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Crewrimple&layout=donut&langs_count=20&theme=github_dark"/>
+</p>
+
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1746A2,100:00BFFF&height=100&section=footer"/>
 </p>
